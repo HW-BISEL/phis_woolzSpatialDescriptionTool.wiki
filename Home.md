@@ -102,7 +102,7 @@ NOTE: if that fails, perhaps with an error about a `missing install.sh`, try: `
 change into `src/External/fcgi`
 then run:
 ```
-tar -xxf fcgi-2.4.0.tar.gz
+tar -zxf fcgi-2.4.0.tar.gz
 patch -p0 < fcgi-2.4.0-patch-01
 cd fcgi-2.4.0/
 export PATH="$MA"/bin:$PATH
@@ -116,7 +116,7 @@ then run:
 mkdir -p $MA/lib/.libs
 cp /data0/MouseAtlas/src/External/Fcgi/fcgi-2.4.0/libfcgi/.libs/* /data0/MouseAtlas/build/lib/.libs
 cd $MA/lib/
-ln -s ./libs/* .
+ln -s .libs/* .
 ```
 finally, rerun configure, make, make install
 
