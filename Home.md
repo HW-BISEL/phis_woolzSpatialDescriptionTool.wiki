@@ -91,7 +91,7 @@ make install
 
 NOTE: if you get an error like: `/usr/bin/ld: cannot find -lfl` this means you need to *install flex-devel*
 
-NOTE: if you get an error like:  `please use m4_pattern_allow` this means you need to run `libtoolize —force` before the mybuild.sh (or perhaps mkdir m4)
+NOTE: if you get an error like:  `please use m4_pattern_allow` this means you need to run `libtoolize —-force` before the mybuild.sh (or perhaps mkdir m4)
 
 NOTE: if that fails, perhaps with an error about a `missing install.sh`, try: `libtoolize --force ; autoreconf -fi`
 
