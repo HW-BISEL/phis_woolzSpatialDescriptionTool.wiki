@@ -55,10 +55,15 @@ then run:
 tar zxvf nifticlib-2.0.0.tar.gz
 cd nifticlib-2.0.0/
 cmake -i
+```
+
+set the following values, leaving the rest as default:
+```
 CMAKE_BUILD_TYPE = Release
 CMAKE_INSTALL_PREFIX = /data0/MouseAtlas/build
 ```
-USE DEFAULT VALUES FOR THE REST! then:
+
+then:
 ```
 make -j 8
 make install
@@ -76,7 +81,7 @@ then run:
 cp build.sh mybuild.sh
 ```
 change value of MA that is exported
-remove —enable-test from configure line
+remove `—enable-test` from configure line
 then run:
 ```
 ./mybuild.sh
@@ -87,6 +92,7 @@ make install
 NOTE: if you get an error like: `/usr/bin/ld: cannot find -lfl` this means you need to *install flex-devel*
 
 NOTE: if you get an error like:  `please use m4_pattern_allow` this means you need to run `libtoolize —force` before the mybuild.sh (or perhaps mkdir m4)
+
 NOTE: if that fails, perhaps with an error about a `missing install.sh`, try: `libtoolize --force ; autoreconf -fi`
 
 
