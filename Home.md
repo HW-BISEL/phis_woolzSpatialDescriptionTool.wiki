@@ -116,7 +116,7 @@ then run:
 mkdir -p $MA/lib/.libs
 cp /data0/MouseAtlas/src/External/Fcgi/fcgi-2.4.0/libfcgi/.libs/* /data0/MouseAtlas/build/lib/.libs
 cd $MA/lib/
-ln -s .libs/* .
+ln -s ./libs/* .
 ```
 finally, rerun configure, make, make install
 
