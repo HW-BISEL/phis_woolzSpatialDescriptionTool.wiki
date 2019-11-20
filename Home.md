@@ -178,7 +178,7 @@ once git issues resolved, run:
 autoreconf -fi
 export CFLAGS='-O3 -mfpmath=sse'
 export CXXFLAGS='-O3 -mfpmath=sse'
-./configure --with-fcgi-incl=$MA/include --with-fcgi-lib=$MA/lib --with-nifti-incl=$MA/include --with-nifti-lib=$MA/lib --with-log4cpp-incl=$MA/include --with-log4cpp-lib=$MA/lib --with-wlz-incl=$MA/include --with-wlz-lib=$MA/lib  --enable-openmp
+./configure --with-fcgi-incl=$MA/include --with-fcgi-lib=$MA/lib --with-nifti-incl=$MA/include --with-nifti-lib=$MA/lib --with-log4cpp-incl=$MA/include --with-log4cpp-lib=$MA/lib --with-wlz-incl=$MA/include --with-wlz-lib=$MA/lib --with-jpeg-includes=$MA/include --with-jpeg-libraries=$MA/lib --enable-openmp
 make -j 8
 make install
 ```
